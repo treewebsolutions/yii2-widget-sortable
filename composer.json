@@ -1,5 +1,5 @@
 {
-	"name": "twsro/yii2-widget-sortable",
+	"name": "treewebsolutions/yii2-widget-sortable",
 	"description": "Yii2 Sortable widget",
 	"keywords": ["yii2", "sortable", "widget", "tws"],
 	"type": "yii2-extension",
