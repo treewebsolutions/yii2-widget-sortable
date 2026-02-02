@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AACA,mBAAoB;EACnB,QAAQ,EAAE,QAAQ;EAClB,6BAAU;IACT,QAAQ,EAAE,QAAQ;IAClB,OAAO,EAAE,CAAC;IACV,MAAM,EAAE,CAAC;IACT,UAAU,EAAE,IAAI;EAEjB,kCAAe;IACd,QAAQ,EAAE,QAAQ;EAEnB,0CAAuB;IACtB,YAAY,EAAE,IAAI;IAClB,OAAO,EAAE,YAAY;IACrB,MAAM,EAAE,IAAI",
+"sources": ["yii.sortable.scss"],
+"names": [],
+"file": "yii.sortable.css"
+}

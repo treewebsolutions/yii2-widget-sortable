@@ -1,0 +1,18 @@
+
+.sortable-container {
+	position: relative;
+	.sortable {
+		position: relative;
+		padding: 0;
+		margin: 0;
+		list-style: none;
+	}
+	.sortable-item {
+		position: relative;
+	}
+	.sortable-item__handle {
+		margin-right: 10px;
+		display: inline-block;
+		cursor: move;
+	}
+}
